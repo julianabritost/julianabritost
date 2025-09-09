@@ -1,16 +1,19 @@
-## Hi there 👋
+# Olá, eu sou a Juliana Santana 👋
 
-<!--
-**julianabritost/julianabritost** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante de Ciência da Computação (UNICID)  
+🔐 Aspirante a Cybersecurity | Transição de carreira para Segurança da Informação  
+💻 Interesses: Linux, Redes, Python, Git, Segurança de Sistemas
 
-Here are some ideas to get you started:
+## 🌟 Habilidades
+- Segurança da Informação • Redes de Computadores • Linux
+- Python • Git/GitHub
+- Comunicação • Trabalho em Equipe • Resolução de Problemas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Objetivo
+Construir carreira sólida em Segurança da Informação, aplicando boas práticas e contribuindo com projetos reais.
+
+## 📂 Projetos em Destaque
+- CentralWatch — Registro de Ocorrências 24h (CLI em Python)
+
+## 🌐 Conecte-se comigo
+- LinkedIn: https://www.linkedin.com/in/julianabritost
