@@ -13,7 +13,7 @@
 Construir carreira sólida em Segurança da Informação, aplicando boas práticas e contribuindo com projetos reais.
 
 ## 📂 Projetos em Destaque
-- CentralWatch — Registro de Ocorrências 24h (CLI em Python)
+- [CentralWatch — Registro de Ocorrências 24h (CLI em Python)](https://github.com/julianabritost/centralwatch)
 
 ## 🌐 Conecte-se comigo
 - LinkedIn: https://www.linkedin.com/in/julianabritost
